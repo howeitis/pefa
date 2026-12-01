@@ -1,9 +1,10 @@
 import { Link } from 'react-router';
-import { clubsIn, decree, domestic, league, lore, scene } from '~/canon';
+import { clubsIn, decree, domestic, globalSeries, league, lore, scene } from '~/canon';
 import { CrestGrid } from '~/components/floodlight/CrestGrid';
 import { CrestOrbit } from '~/components/floodlight/CrestOrbit';
 import { DraftConstellation } from '~/components/floodlight/DraftConstellation';
 import { Hero } from '~/components/floodlight/Hero';
+import { PartnerLogo } from '~/components/floodlight/PartnerLogo';
 import { Section } from '~/components/floodlight/Section';
 import { StampedStat, StatRow } from '~/components/floodlight/StampedStat';
 import { metaFor } from '~/meta';
@@ -21,6 +22,16 @@ const FEATURED_DECREES = [
   'retroactive-scoring',
   'broadcast-dimensions',
 ].map(decree);
+
+/**
+ * The Series as a step-ladder: each round is hosted by the higher seed, who waits for the winner
+ * of the round below. Pairings and grounds follow the game's engine/globalSeries.ts.
+ */
+const LADDER = [
+  { round: 'PO', home: '3rd', away: '4th', ground: '3rd’s ground', step: '' },
+  { round: 'SF', home: '2nd', away: 'Play-off winner', ground: '2nd’s ground', step: 'md:ml-16' },
+  { round: 'F', home: '1st', away: 'Semi-final winner', ground: '1st’s ground', step: 'md:ml-32' },
+] as const;
 
 export default function SuperiorLeague() {
   const zones = domestic.zoneLabels;
@@ -133,7 +144,7 @@ export default function SuperiorLeague() {
             {
               where: 'Top 4',
               name: zones.european,
-              body: 'Qualification for the intercontinental play-off series, and the broadcast windows that come with it.',
+              body: 'A seat in the Global Series presented by GloobAl: a step-ladder play-off for the GloobAl Pin, and the broadcast windows that come with it.',
             },
             {
               where: 'Bottom 3',
@@ -154,14 +165,94 @@ export default function SuperiorLeague() {
         </ol>
         <p className="reveal mt-10 max-w-3xl text-lg text-ink-muted">
           Knockout football continues in <strong className="text-ink">{domestic.cupName}</strong>,
-          presented by our technology partner, where ties can still be lost. PEFA™ regards this as
-          heritage content.
+          presented by Clawed AI, where ties can still be lost. PEFA™ regards this as heritage
+          content.
+        </p>
+      </Section>
+
+      <Section
+        id="series"
+        index="05"
+        kicker="The Global Series"
+        title="Four clubs. Three ties. *One pin.*"
+        intro={
+          <>
+            <p className="flex flex-wrap items-center gap-x-3 gap-y-2">
+              <span>Presented by</span>
+              <PartnerLogo name="GloobAl" size="sm" />
+            </p>
+            <p>
+              A season settled at gameweek 38 left broadcast windows unsold. After the final round,
+              the top four now play a step-ladder for the GloobAl Pin. {globalSeries.explainer}
+            </p>
+            <p>
+              The table still crowns the champions. The Series is its own trophy, and its own pot.
+            </p>
+          </>
+        }
+      >
+        <div className="grid items-end gap-12 lg:grid-cols-[1fr_auto]">
+          <ol className="space-y-4">
+            {LADDER.map((step) => (
+              <li
+                key={step.round}
+                data-reveal="clip"
+                className={`spotlight rounded-sm border border-rule bg-surface/60 p-6 transition-colors duration-500 hover:border-accent/60 sm:p-8 ${step.step}`}
+              >
+                <p className="smallcaps text-ink-muted">
+                  {globalSeries.roundLabels[step.round]}
+                  <span aria-hidden="true"> · </span>
+                  <span className="sr-only">, at </span>
+                  {step.ground}
+                </p>
+                <p className="mt-3 font-display text-3xl">
+                  <span className="text-accent">{step.home}</span>{' '}
+                  <span className="text-ink-faint">v</span> {step.away}
+                </p>
+              </li>
+            ))}
+          </ol>
+          <figure className="reveal mx-auto flex flex-col items-center text-center">
+            <img
+              src="/series/gloobal-pin.webp"
+              alt="The GloobAl Pin: a gold map pin bearing the Superior League knot, on a globe and a black plinth."
+              width={180}
+              height={400}
+              decoding="async"
+              loading="lazy"
+              className="h-72 w-auto sm:h-80"
+            />
+            <figcaption className="smallcaps mt-4 text-ink-muted">The GloobAl Pin</figcaption>
+          </figure>
+        </div>
+        <div className="mt-20">
+          <StatRow>
+            <StampedStat
+              value={`£${globalSeries.potM.winner}M`}
+              label="To the winner"
+              note="On top of the league position payout."
+            />
+            <StampedStat
+              value={`£${globalSeries.potM.runnerUp}M`}
+              label="To the runner-up"
+              note="The other two semi-finalists receive the experience."
+            />
+            <StampedStat
+              value="1"
+              label="Match for the champions"
+              note="The higher a club finishes, the fewer it must win. PEFA™ regards this as fairness."
+            />
+          </StatRow>
+        </div>
+        <p className="reveal mt-10 max-w-3xl text-lg text-ink-muted">
+          Every tie is played at the higher seed’s ground. Level after ninety minutes, it goes to
+          extra time, then penalties: the one part of the Series still left to chance.
         </p>
       </Section>
 
       <Section
         id="decrees"
-        index="05"
+        index="06"
         kicker="League decrees"
         title="The rules change every *summer.*"
         intro={
@@ -196,7 +287,7 @@ export default function SuperiorLeague() {
         </Link>
       </Section>
 
-      <Section id="global" index="06" kicker={globalGame.heading} title="Global, *by design.*">
+      <Section id="global" index="07" kicker={globalGame.heading} title="Global, *by design.*">
         <div className="reveal max-w-3xl space-y-5 text-lg text-ink-muted">
           {globalGame.body.map((p) => (
             <p

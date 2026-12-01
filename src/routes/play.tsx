@@ -199,7 +199,8 @@ export default function Play() {
           </li>
           <li>
             <strong>Survive the board</strong> and build your manager reputation over a 38-game
-            league season and a knockout cup, the Clawed AI Cup.
+            league season, a knockout cup (the Clawed AI Cup) and, for the top four, the Global
+            Series play-off.
           </li>
           <li>
             <strong>Adapt to league decrees</strong> that rewrite the rules each season: away wins

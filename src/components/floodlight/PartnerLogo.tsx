@@ -1,5 +1,5 @@
 /**
- * Transparent on-dark lockups for PEFA's three technology partners.
+ * Transparent on-dark lockups for PEFA's four technology partners.
  * Heights are tuned per aspect ratio so all three wordmarks match optically
  * when seated side by side.
  */
@@ -29,6 +29,13 @@ const LOGOS: Record<string, PartnerLogoSpec> = {
     width: 790,
     height: 236,
     heightClass: { md: 'h-12 sm:h-14', sm: 'h-7 sm:h-8' },
+  },
+  /** From the game's `public/series/gloobal-logo.png`; its letters carry their own white. */
+  GloobAl: {
+    src: '/partners/gloobal.webp',
+    width: 410,
+    height: 95,
+    heightClass: { md: 'h-10 sm:h-12', sm: 'h-6 sm:h-7' },
   },
 };
 

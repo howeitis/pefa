@@ -71,6 +71,7 @@ const SOURCES = [
   'data/domesticLeagues.ts',
   'data/league.ts',
   'engine/legacyMarket.ts',
+  'engine/globalSeries.ts',
 ];
 
 const lore = await load(`export * from '@/data/lore';`);
@@ -79,6 +80,9 @@ const clubs = await load(`
 `);
 const clubLore = await load(`export { CLUB_LORE } from '@/data/clubLore';`);
 const decrees = await load(`export { DECREES } from '@/engine/decrees';`);
+const series = await load(`
+  export { SERIES_ROUND_ORDER, SERIES_ROUND_LABELS, SERIES_EXPLAINER, GLOBAL_SERIES_POT } from '@/engine/globalSeries';
+`);
 const domestic = await load(`
   export { DOMESTIC_LEAGUES, DOMESTIC_CLUBS } from '@/data/domesticLeagues';
   export { LEAGUE_NAME, LEAGUE_NAME_SHORT, LEAGUE_SEASON_LABEL, CUP_NAME, CUP_NAME_SHORT, ZONE_LABELS, BOTTOM_ZONE_PHRASE } from '@/data/league';
@@ -149,6 +153,12 @@ const outputs = {
     legacyClubName: domestic.LEGACY_CLUB_NAME,
     leagues: domestic.DOMESTIC_LEAGUES,
     clubs: domestic.DOMESTIC_CLUBS,
+  },
+  'globalSeries.json': {
+    roundOrder: series.SERIES_ROUND_ORDER,
+    roundLabels: series.SERIES_ROUND_LABELS,
+    explainer: series.SERIES_EXPLAINER,
+    potM: series.GLOBAL_SERIES_POT,
   },
 };
 

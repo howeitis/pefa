@@ -7,6 +7,7 @@ import clubLoreJson from './game/clubLore.json';
 import clubsJson from './game/clubs.json';
 import decreesJson from './game/decrees.json';
 import domesticJson from './game/domesticLeagues.json';
+import globalSeriesJson from './game/globalSeries.json';
 import loreJson from './game/lore.json';
 
 export interface Club {
@@ -58,6 +59,16 @@ export const clubs = clubsJson.clubs as Club[];
 export const clubLore = clubLoreJson as Record<string, ClubLore>;
 export const decrees = decreesJson as Decree[];
 export const domestic = domesticJson;
+/**
+ * The Global Series presented by GloobAl: the top four's step-ladder after gameweek 38.
+ * Round names, the one-line explainer and the pot (£M) come from the game's engine.
+ */
+export const globalSeries = globalSeriesJson as {
+  roundOrder: ('PO' | 'SF' | 'F')[];
+  roundLabels: Record<'PO' | 'SF' | 'F', string>;
+  explainer: string;
+  potM: { winner: number; runnerUp: number };
+};
 
 export const clubById = (id: string): Club | undefined => clubs.find((c) => c.id === id);
 export const crestSrc = (club: Club) => `/club-crests/${club.logo}`;

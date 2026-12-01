@@ -1,19 +1,21 @@
 {
-  "gameCommit": "e3165671fb82ce7fb75fadeaae774a11e82a07c5",
+  "gameCommit": "6d846499eb4200d2a9c09abccd1eea9307b33611",
   "sources": {
     "src/data/lore.ts": "4e41a4224c8775d40a5322ed5654c57c64f2eda6fbca14fb718623b8f348f741",
     "src/data/clubs.ts": "71ad33ec9e44c28ee6202324e01164edff7d5fbdb02223822189ad77aa98df71",
     "src/data/clubLore.ts": "50d1f23fda96834eaf8a77aec6865e1e966da8e9532f7e559a8aeb2351442eb1",
     "src/engine/decrees.ts": "75c7269f21f5c4a2b22e1b88d819c1389fb0ad33997cb3423318e3aaec245b21",
     "src/data/domesticLeagues.ts": "517e45ee9f5ab9eb9895f8356f30e03192b40b524e9d31e5f49cc264178cbae3",
-    "src/data/league.ts": "0b588f38def981ae0dba222ae53aad5f130802ff8c46cb28f781c032dc8ee6f4",
-    "src/engine/legacyMarket.ts": "ab22c24030d3be594fea906902589e21bcd467887ec001709cf933b701f90d32"
+    "src/data/league.ts": "f7e6421782d2cb665f225ce201a7acf3676976ed1fd7801de415f99333cbfec8",
+    "src/engine/legacyMarket.ts": "ab22c24030d3be594fea906902589e21bcd467887ec001709cf933b701f90d32",
+    "src/engine/globalSeries.ts": "13dc1245894aa9fa0a2e0ef19a11f907d300a9a7d565ba63d124daab0a2d129a"
   },
   "outputs": {
     "lore.json": "9137a1eb389e3d005afe17057c240ae2e8a29e7fac94109dd83a2b24dae2179c",
     "clubs.json": "cdd952c2e296bdc0da52abd91c447b364015866c4e3cb0f77d379add80995258",
     "clubLore.json": "24440eb2f0b31634efb34f01ddf0c5f0f30dd6122a94d8a54fc35cf642263847",
     "decrees.json": "adbe540cd73255cc43506d0acf8139c0ca34695a85ca66f150e20c712cd6dabe",
-    "domesticLeagues.json": "ddeae833d13feb66de71ccd304eaf90f62325d15b7715b17b59237f4ea7a9af1"
+    "domesticLeagues.json": "a957075ab0a6f0bb7b4e11e021f12e8db2940cecbc9785e501fc5beb3bf7a2d3",
+    "globalSeries.json": "1d4342c81c696479e5cfb3e745ba8a8bfcd5d584403ac007aea2d211560bcbaa"
   }
 }

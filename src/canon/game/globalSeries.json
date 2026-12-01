@@ -1,0 +1,17 @@
+{
+  "roundOrder": [
+    "PO",
+    "SF",
+    "F"
+  ],
+  "roundLabels": {
+    "PO": "Play-off",
+    "SF": "Semi-final",
+    "F": "Final"
+  },
+  "explainer": "1st goes straight to the final. 2nd waits in the semi-final. 3rd and 4th start in the play-off.",
+  "potM": {
+    "winner": 18,
+    "runnerUp": 9
+  }
+}

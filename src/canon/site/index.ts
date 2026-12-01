@@ -18,6 +18,15 @@ export interface SiteCanonEntry {
   surfaces: string[];
 }
 
+/**
+ * PEFA's fourth technology partner. The game names GloobAl only as the Global Series' presenting
+ * partner and gives it no role line, so the role is site canon (`gloobal-partner`).
+ */
+export const GLOOBAL = {
+  name: 'GloobAl',
+  role: 'Search, maps, and the location of every subscriber',
+} as const;
+
 export const SITE_CANON: SiteCanonEntry[] = [
   {
     id: 'pefa-mark',
@@ -211,5 +220,26 @@ export const SITE_CANON: SiteCanonEntry[] = [
       'Each request for disclosure makes a PEFA document more redacted. Further requests are processed at a higher subscription tier.',
     ],
     surfaces: ['/investors/annual-report', '/governance/committee-minutes'],
+  },
+  {
+    id: 'gloobal-partner',
+    title: 'GloobAl, technology partner',
+    status: 'proposed-for-game',
+    facts: [
+      'GloobAl joined Microsack, Clawed AI and ChatGDP as PEFA’s fourth technology partner on 30 November 2036, as presenting partner of the Global Series.',
+      'GloobAl provides search, maps and subscriber location: it confirms every supporter is watching from a licensed territory and recommends a nearer one at a higher tier. Its assistant summarises any match, so nobody has to watch it.',
+    ],
+    surfaces: ['/technology', '/partners', '/newsroom/gloobal-global-series'],
+  },
+  {
+    id: 'global-series',
+    title: 'The Global Series presented by GloobAl',
+    status: 'site-only',
+    facts: [
+      'PEFA introduced the Series because a season settled at gameweek 38 left broadcast windows unsold.',
+      'Every tie is played at the higher seed’s ground, so the higher a club finishes, the fewer matches it must win. PEFA regards this as fairness.',
+      'The trophy is the GloobAl Pin, a map pin, so the winner is always located.',
+    ],
+    surfaces: ['/superior-league#series', '/newsroom/gloobal-global-series'],
   },
 ];
