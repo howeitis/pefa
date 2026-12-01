@@ -3,7 +3,7 @@
  * placement. `routes.ts` builds the router from it, the root layout reads
  * the material from it, and `react-router.config.ts` prerenders from it.
  *
- * Materials (PLAN.md §3):
+ * Materials:
  * - `floodlight` — the dark brand pages. Keynote energy.
  * - `filing`     — the paper documents. Ledgers, footnotes, redactions.
  * - `ooc`        — out of character. Plain, flat, addressed to the real visitor.
