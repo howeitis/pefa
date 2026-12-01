@@ -4,6 +4,7 @@ import { Hero } from '~/components/floodlight/Hero';
 import { PartnerLogo } from '~/components/floodlight/PartnerLogo';
 import { PartnerPanel } from '~/components/floodlight/PartnerPanel';
 import { Section } from '~/components/floodlight/Section';
+import { GLOOBAL } from '~/canon/site';
 import { metaFor } from '~/meta';
 
 export const meta = () => metaFor('/technology');
@@ -12,8 +13,13 @@ const partners = scene('partners');
 const techSection = lore.prospectus.sections.find((s) => s.heading === 'Technology Partners')!;
 const role = (name: string) => partners.partners!.find((p) => p.name === name)!.role;
 
-/** One matchday, as the three partners produce it. Site canon: `match-production`. */
+/** One matchday, as the four partners produce it. Site canon: `partner-roles`, `gloobal-partner`. */
 const PIPELINE = [
+  {
+    when: 'Before',
+    who: 'GloobAl',
+    what: 'Locates every subscriber, confirms they are watching from a licensed territory, and suggests a nearer one at a higher tier.',
+  },
   {
     when: 'Before',
     who: 'Clawed AI',
@@ -52,9 +58,9 @@ export default function Technology() {
         index="01"
         id="partners"
         kicker="Technology leadership"
-        title="Three partners. *One* match."
+        title="Four partners. *One* match."
       >
-        <div className="grid gap-6 lg:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2">
           <PartnerPanel
             index="01"
             name="Microsack"
@@ -112,6 +118,36 @@ export default function Technology() {
             <p>
               Supporter reaction is generated in advance of the result, which PEFA™ considers
               efficient.
+            </p>
+          </PartnerPanel>
+
+          <PartnerPanel
+            index="04"
+            name={GLOOBAL.name}
+            role={GLOOBAL.role}
+            footer={
+              <p>
+                <span className="text-ink-muted">Presenting partner of</span> the Global Series.{' '}
+                <Link
+                  viewTransition
+                  to="/superior-league#series"
+                  className="group font-semibold hover:text-accent"
+                >
+                  The winner takes the Pin{' '}
+                  <span aria-hidden="true" className="arrow">
+                    →
+                  </span>
+                </Link>
+              </p>
+            }
+          >
+            <p>
+              GloobAl knows where every supporter is. It confirms each subscriber is watching from a
+              licensed territory, and recommends a nearer one at a higher tier.
+            </p>
+            <p>
+              Its assistant will summarise any match on request, so that nobody has to watch it. The
+              summary is available before kick-off.
             </p>
           </PartnerPanel>
         </div>

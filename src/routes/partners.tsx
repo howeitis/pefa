@@ -3,12 +3,15 @@ import { clubLore, domestic, formatFollowers, scene } from '~/canon';
 import { Hero } from '~/components/floodlight/Hero';
 import { PartnerLogo } from '~/components/floodlight/PartnerLogo';
 import { Section } from '~/components/floodlight/Section';
+import { GLOOBAL } from '~/canon/site';
 import { CountUp } from '~/components/motion/CountUp';
 import { metaFor } from '~/meta';
 
 export const meta = () => metaFor('/partners');
 
 const partners = scene('partners');
+/** The game's three, plus GloobAl (site canon: `gloobal-partner`). */
+const techPartners = [...partners.partners!, GLOOBAL];
 
 /** Combined TokTok following of all 30 clubs, from their listing figures. */
 const combinedReach = Object.values(clubLore).reduce((sum, l) => sum + l.tokTokFollowers, 0);
@@ -54,8 +57,8 @@ export default function Partners() {
         kicker="Technology partners"
         title="The match is *supervised.*"
       >
-        <ul className="grid gap-px overflow-hidden rounded-sm border border-rule bg-rule md:grid-cols-3">
-          {partners.partners!.map((p) => (
+        <ul className="grid gap-px overflow-hidden rounded-sm border border-rule bg-rule md:grid-cols-2 xl:grid-cols-4">
+          {techPartners.map((p) => (
             <li
               key={p.name}
               data-reveal="clip"
@@ -67,7 +70,7 @@ export default function Partners() {
           ))}
         </ul>
         <p className="mt-6 text-sm text-ink-muted">
-          Clawed AI is also title partner of {domestic.cupName}.{' '}
+          Clawed AI is also title partner of {domestic.cupName}. GloobAl presents the Global Series.{' '}
           <Link
             viewTransition
             to="/technology"

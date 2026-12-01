@@ -71,7 +71,7 @@ export const PAGES: SitePage[] = [
     path: '/technology',
     title: 'Technology Partners',
     label: 'Technology',
-    description: 'Microsack, Clawed AI and ChatGDP. The match is supervised.',
+    description: 'Microsack, Clawed AI, ChatGDP and GloobAl. The match is supervised.',
     material: 'floodlight',
     nav: 'primary',
   },
