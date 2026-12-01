@@ -1,6 +1,6 @@
 /**
  * Canon lint. The site may add lore, but it must not contradict the game's
- * locked canon (PLAN.md §2.1) or hand-edit the imported copy of it.
+ * locked canon (see CANON.md) or hand-edit the imported copy of it.
  */
 import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';

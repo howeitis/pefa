@@ -7,6 +7,10 @@ playwright-report/
 .DS_Store
 .vercel
 # Real federation marks, the game's hero art and the game's own icons: kept
-# locally for reference, never shipped. See PLAN.md §7.
+# locally for reference, never shipped.
 _excluded/
 public/og/
+
+# Private working notes, kept local
+CLAUDE.md
+PLAN.md

@@ -31,6 +31,8 @@ places in the league.
 | [Newsroom](https://pefa-alpha.vercel.app/newsroom)               | Press releases from incorporation to the present                                              |
 | [Play](https://pefa-alpha.vercel.app/play)                       | Out of character: what the game is, screenshots, trailers and a plain FAQ                     |
 
+Plus a page for every club, leadership, careers, partners, support and legal.
+
 ## Stack
 
 React 19 and [React Router 8](https://reactrouter.com/) in framework mode, with every route
@@ -42,6 +44,7 @@ Hosted on Vercel. No cookies, no third-party requests, self-hosted fonts.
 Requires Node 22.18 or later.
 
 ```bash
+git clone https://github.com/howeitis/pefa.git && cd pefa
 npm install
 npm run dev        # http://localhost:5173
 ```
@@ -58,6 +61,7 @@ repo is private; `npm run canon:import` only works with it checked out next to t
 | `npm run preview`      | Serves the build on :4173, the way a static host would                                                               |
 | `npm run typecheck`    | Route typegen + `tsc`                                                                                                |
 | `npm run lint`         | ESLint, zero warnings allowed                                                                                        |
+| `npm run format`       | Prettier (`format:check` to verify without writing)                                                                  |
 | `npm test`             | Vitest: the canon lint and build checks (see [Canon](#canon))                                                        |
 | `npm run test:e2e`     | Playwright against the build: every route at desktop and 375px, axe, no off-site requests                            |
 | `npm run canon:import` | Re-imports locked canon from `../superior-league-2036` (read-only)                                                   |
@@ -121,3 +125,7 @@ The site is built to move, without ever hiding content from someone who can't ru
   sets a cookie.
 - **No real marks.** Real federation crests and art showing real brands are kept out of the repo.
   The satire is aimed at the breakaway, not at the clubs that stayed behind.
+
+## License
+
+[MIT](LICENSE) © 2026 Owen Howe

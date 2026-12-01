@@ -2,7 +2,7 @@ import { type FormEvent, useId, useState } from 'react';
 
 /**
  * The Supporter Feedback form. It goes nowhere, on purpose: the reply is
- * worked out here in the browser and nothing is sent or stored (PLAN.md §1).
+ * worked out here in the browser and nothing is sent or stored.
  * It asks for no name or contact details, so there is no personal data to
  * mishandle even by accident.
  */

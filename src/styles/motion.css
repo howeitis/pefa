@@ -9,7 +9,7 @@
  * reduced-motion visitor, gets the plain page.
  *
  * Text-bearing elements move or unmask; they never pass through partial
- * opacity, which reads as a contrast failure (see PLAN.md §9). Only
+ * opacity, which reads as a contrast failure. Only
  * decorative pieces fade.
  */
 

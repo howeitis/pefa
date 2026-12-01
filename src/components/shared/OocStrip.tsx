@@ -8,7 +8,7 @@ import { Link, useLocation } from 'react-router';
 import { ASSISTANT_NOTE } from '~/content/game';
 import { PLAY_LINKS } from '~/play-links';
 
-/** Exact wording, fixed by PLAN.md §8. No name, no link. */
+/** Exact wording; every page footer carries it. No name, no link. */
 export const FICTION_NOTICE =
   'PEFA™, the Superior League and everyone named here are fictional. This site is a satirical companion to Superior League 2036.';
 

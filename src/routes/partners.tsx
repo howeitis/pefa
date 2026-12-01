@@ -25,7 +25,7 @@ const PRODUCTS = [
 
 /**
  * House content: PEFA advertising its own inventory. Labelled as house
- * content, never presented as a real sponsor (PLAN.md §1, advertising honesty).
+ * content, never presented as a real sponsor (advertising honesty).
  */
 const HOUSE_INVENTORY = [
   {

@@ -2,7 +2,7 @@
  * Site-side overrides to the game's club lore.
  *
  * The game's `clubLore.ts` names some real companies and funds as club owners.
- * That breaks the "no real marks" rule (PLAN.md §1), and on a page styled as
+ * That breaks the "no real marks" rule (README, House rules), and on a page styled as
  * an investor filing the names read as claims. The site replaces them with
  * invented names that keep each line's joke. The imported canon in
  * `src/canon/game/` is untouched; these are applied on top of it.
