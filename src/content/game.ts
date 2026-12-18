@@ -29,7 +29,7 @@ export const FAQ: { q: string; a: string }[] = [
   },
   {
     q: 'Can I play it in my browser?',
-    a: 'Yes. The web version runs in any modern browser, on desktop or phone, with nothing to install. There is also a free Android app on Google Play and an open iOS test on TestFlight.',
+    a: 'Yes. The web version runs in any modern browser, on desktop or phone, with nothing to install. There are also free apps on the App Store for iPhone and Google Play for Android.',
   },
   {
     q: 'Is Superior League 2036 on Android?',
@@ -37,7 +37,7 @@ export const FAQ: { q: string; a: string }[] = [
   },
   {
     q: 'Is Superior League 2036 on iPhone or iOS?',
-    a: 'Yes. The native iOS app is in open testing on Apple TestFlight and free to join. Install TestFlight from the App Store, then open the join link to download it.',
+    a: 'Yes. The native iOS app is live on the App Store and free to install.',
   },
   {
     q: 'Are real clubs or players in the game?',

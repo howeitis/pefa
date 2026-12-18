@@ -372,8 +372,8 @@ export default function Home() {
           <p className="max-w-2xl">
             <strong>Out of character:</strong> PEFA™ is the villain of Superior League 2036, a
             satirical football manager game (a soccer management simulator, in American). Take a
-            club into PEFA’s league and try to win anyway. It’s free, plays in your browser, is live
-            on Google Play, and is in open iOS testing on TestFlight.
+            club into PEFA’s league and try to win anyway. It’s free, plays in your browser, and is
+            live on the App Store and Google Play.
           </p>
           <div className="flex shrink-0 flex-col gap-3 sm:items-end">
             <Link
@@ -389,7 +389,7 @@ export default function Home() {
                 rel="noopener"
                 className="flex-1 rounded-md border-2 border-ooc-ink px-4 py-2.5 text-center font-semibold sm:flex-initial"
               >
-                Join iOS TestFlight
+                Get it on the App Store
               </a>
               <a
                 href={PLAY_LINKS.android}

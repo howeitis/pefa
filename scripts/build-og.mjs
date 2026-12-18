@@ -335,9 +335,7 @@ for (const page of siteMap.PAGES) {
     title: home ? 'Football did not die. It was algorithmically optimized.' : page.title,
     subtitle: home ? 'PEFA™ owns and operates the Superior League.' : page.description,
     footer:
-      page.material === 'ooc'
-        ? 'A football management game. Web, Android and iOS (TestFlight).'
-        : undefined,
+      page.material === 'ooc' ? 'A football management game. Web, Android and iOS.' : undefined,
   });
 }
 

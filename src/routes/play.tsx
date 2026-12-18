@@ -80,8 +80,7 @@ export default function Play() {
       </h1>
       <p className="mt-4 text-xl font-semibold leading-snug">
         A free, satirical football manager game. A soccer management simulator, if you’re reading
-        this in America. No real clubs, and it plays in your browser, on Android, or on iPhone via
-        TestFlight.
+        this in America. No real clubs, and it plays in your browser, on iPhone or on Android.
       </p>
       <p className="mt-6 text-lg leading-relaxed">
         This website is satire. PEFA™ is the villain of <strong>Superior League 2036</strong>, a
@@ -90,13 +89,13 @@ export default function Play() {
         to win anyway.
       </p>
       <p className="mt-6 flex w-fit items-center gap-2 rounded-full bg-ooc px-3 py-1 text-xs font-semibold text-ooc-ink">
-        New · Open iOS testing on TestFlight · Live on Google Play
+        New · Live on the App Store and Google Play
       </p>
       <div className="flex flex-wrap gap-x-3">
         <ActionLink href={PLAY_LINKS.web}>
           Play the free football manager game in your browser
         </ActionLink>
-        <ActionLink href={PLAY_LINKS.ios}>Join the iOS beta on TestFlight</ActionLink>
+        <ActionLink href={PLAY_LINKS.ios}>Get the iPhone app on the App Store</ActionLink>
         <ActionLink href={PLAY_LINKS.android}>Get the Android app on Google Play</ActionLink>
       </div>
 
@@ -225,12 +224,12 @@ export default function Play() {
         </p>
       </Section>
 
-      <Section title="On iOS" tag="Open testing on TestFlight">
+      <Section title="On iOS" tag="Now live on the App Store">
         <p>
-          The native iPhone app is in open testing on Apple TestFlight. Install the free TestFlight
-          app from the App Store, then open the link below to join and download it.
+          The native iPhone app is out on the App Store. It is free, and anyone can install it from
+          the store page, no test sign-up needed.
         </p>
-        <ActionLink href={PLAY_LINKS.ios}>Join on TestFlight</ActionLink>
+        <ActionLink href={PLAY_LINKS.ios}>Get it on the App Store</ActionLink>
       </Section>
 
       <Section title="On Android" tag="Now live on Google Play">
