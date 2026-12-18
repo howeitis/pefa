@@ -78,7 +78,7 @@ export default function Careers() {
           <p>
             <strong>Out of character:</strong> this one is real. The Manager’s job is Superior
             League 2036, a free football management simulator you can play in your browser, on
-            Android, or on iPhone via TestFlight.
+            iPhone or on Android.
           </p>
           <Link
             viewTransition

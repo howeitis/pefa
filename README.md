@@ -11,7 +11,7 @@ places in the league.
 **[pefa-alpha.vercel.app](https://pefa-alpha.vercel.app)** · Play the game:
 [browser](https://superior-league-2036.vercel.app/) ·
 [Android](https://play.google.com/store/apps/details?id=com.howeitis.superiorleague) ·
-[iOS (TestFlight)](https://testflight.apple.com/join/zbyB4qFD)
+[iOS](https://apps.apple.com/us/app/superior-league-2036/id6827202859)
 
 [![The PEFA home page: "Football did not die. It was algorithmically optimized."](docs/home.webp)](https://pefa-alpha.vercel.app)
 
