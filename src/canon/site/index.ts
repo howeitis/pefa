@@ -167,7 +167,7 @@ export const SITE_CANON: SiteCanonEntry[] = [
     status: 'site-only',
     facts: [
       'Launch address delivered 21 May 2035. Founding fifteen confirmed 30 June 2035. Domestic settlement concluded 1 September 2035. “Football” trademark clarification 12 November 2035.',
-      'Clawed AI named Official Referee Partner 20 January 2036. Supporter-trust statement 3 March 2036. First Superior Venues™ certified 15 April 2036. Red Star Beijing and DC Diplomats FC admitted to the draft pool 7 May 2036, taking it from thirteen to fifteen global partners; both are eligible from the 2036 draw and may be drawn in the same summer. Synergy Draft™ 2036 completed 20 June 2036 (the drawn clubs are not named). Superior League app™ live on Google Play 28 October 2036 and in open iOS testing on TestFlight 24 November 2036.',
+      'Clawed AI named Official Referee Partner 20 January 2036. Supporter-trust statement 3 March 2036. First Superior Venues™ certified 15 April 2036. Red Star Beijing and DC Diplomats FC admitted to the draft pool 7 May 2036, taking it from thirteen to fifteen global partners; both are eligible from the 2036 draw and may be drawn in the same summer. Synergy Draft™ 2036 completed 20 June 2036 (the drawn clubs are not named). Superior League app™ live on Google Play 28 October 2036, in open iOS testing on TestFlight 24 November 2036, and on the App Store 17 December 2036.',
     ],
     surfaces: ['/newsroom'],
   },
